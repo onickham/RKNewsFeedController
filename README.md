@@ -6,7 +6,7 @@ Vim install
 
 vim 7.4 +lua
 
-# Towards
+# RKNewsFeedController
 
 ```
 # Lua jit install.
