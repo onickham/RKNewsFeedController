@@ -6,7 +6,7 @@ Vim install
 
 vim 7.4 +lua
 
-# amazonhider
+# RDBMS
 
 ```
 # Lua jit install.
