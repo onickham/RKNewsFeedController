@@ -1,4 +1,4 @@
-vimrc
+guacamole
 ======================================
 
 Vim install
@@ -6,7 +6,7 @@ Vim install
 
 vim 7.4 +lua
 
-### Linux
+# guacamole
 
 ```
 # Lua jit install.
@@ -45,9 +45,9 @@ INSTALL
 
 Use curl (for Mac OS X):
 
-     curl -o - https://raw.githubusercontent.com/ryoppy/vimrc/master/auto-install.sh | sh
+     curl -o - https://raw.githubusercontent.com/ryoppy/guacamole/master/auto-install.sh | sh
 
 or wget (for most UNIX platforms):
 
-     wget -O - https://raw.githubusercontent.com/ryoppy/vimrc/master/auto-install.sh | sh
+     wget -O - https://raw.githubusercontent.com/ryoppy/guacamole/master/auto-install.sh | sh
 
