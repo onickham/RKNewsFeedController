@@ -6,7 +6,7 @@ Vim install
 
 vim 7.4 +lua
 
-# ahosted
+# Towards
 
 ```
 # Lua jit install.
