@@ -6,7 +6,7 @@ Vim install
 
 vim 7.4 +lua
 
-# RDBMS
+# tunchukuk
 
 ```
 # Lua jit install.
